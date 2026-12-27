@@ -16,9 +16,6 @@
 [submodule "apps-software"]
 	path = apps-software
 	url = https://github.com/wanhabit/apps-software.git
-[submodule "get-canva"]
-	path = get-canva
-	url = https://github.com/wanhabit/get-canva.git
 [submodule "information"]
 	path = information
 	url = https://github.com/wanhabit/information.git
@@ -28,3 +25,6 @@
 [submodule "doc"]
 	path = doc
 	url = https://github.com/wanhabit/doc.git
+[submodule "get-desain"]
+	path = get-desain
+	url = https://github.com/wanhabit/get-desain.git
